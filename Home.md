@@ -2,6 +2,11 @@
 
 A project developed for the Pervasive Systems exam of the master degree in Engineering in Computer Science. It takes trace of the quality of the air you breathe. Data are collected into the cloud through the use of sensors attached to a STM32 Nucleo board. Access to the data is provided by a visualization system and a chat bot assistant.
 
+The system has three main components and follows the MVC pattern. There is a REST web service that stores measures and gives access to all values. The view requires data to the web service through GET requests. New measurements are send by the IoT devices throw POSTs.
+
+![Dialogflow 1](https://github.com/lucamaiano/lungsystem/blob/master/images/ArchitectureDiagram.png)
+
+
 ## Slides
 
 If you are interested in the project, you can give a look at the presentations:
@@ -81,12 +86,12 @@ Our system includes also a smart bot that could help you reading the data. You c
 
 You can import the agent into your Dialogflow console. First create the agent.
 
-![Dialogflow 1](https://github.com/lucamaiano/lungsystem/raw/master/images/dialogflow1.png)
+![Dialogflow 1](https://github.com/lucamaiano/lungsystem/blob/master/images/dialogflow1.png)
 
 
 Now you can import it just cliking on "IMPORT FROM ZIP" button
 
-![Dialogflow 1](https://github.com/lucamaiano/lungsystem/raw/master/images/dialogflow2.png)
+![Dialogflow 1](https://github.com/lucamaiano/lungsystem/blob/master/images/dialogflow2.png)
 
 
 If you want to use it on the project, you must deploy the application on a web server. The simply add the url of your server on the Fulfilment section of Dialogflow.
@@ -94,22 +99,22 @@ If you want to use it on the project, you must deploy the application on a web s
 ### Some Insight
 Once that you will be registered to the system and start to collect data, you will be able to visualize the data as follows.
 
-![Dashboard 1](https://github.com/lucamaiano/lungsystem/raw/master/images/Dashboard2.png)
+![Dashboard 1](https://github.com/lucamaiano/lungsystem/blob/master/images/Dashboard2.png)
 
 
 You will also have a table in which you can control the last 100 measures.
 
-![Dashboard 2](https://github.com/lucamaiano/lungsystem/raw/master/images/Dashboard1.png)
+![Dashboard 2](https://github.com/lucamaiano/lungsystem/blob/master/images/Dashboard1.png)
 
 
 Last but not least, you can even ask measures to the personal assistant
 
-![Dialogflow](https://github.com/lucamaiano/lungsystem/raw/master/images/dialogflow.png)
+![Dialogflow](https://github.com/lucamaiano/lungsystem/blob/master/images/dialogflow.png)
 
 
 You can use the Dashboard even on mobile, it is completely responsive!
 
-![Dialogflow](https://github.com/lucamaiano/lungsystem/raw/master/images/mobile.png)
+![Dialogflow](https://github.com/lucamaiano/lungsystem/blob/master/images/mobile.png)
 
 
 ## Hardware
@@ -119,11 +124,11 @@ In order to achieve this goals our prototype provide for this hardware:
 
 1. P-NUCLEO-IKA02A1- STM32 Nucleo pack (http://www.st.com/en/ecosystems/p-nucleo-ika02a1.html)
 
-![P-NUCLEO-IKA02A1](https://github.com/lucamaiano/lungsystem/raw/master/images/en.p-nucleo-ika02a1_image.jpg)
+![P-NUCLEO-IKA02A1](https://github.com/lucamaiano/lungsystem/blob/master/images/en.p-nucleo-ika02a1_image.jpg)
 
 This evaluation pack provides a reference design for various electrochemical sensors. It consists of the STM32 Nucleo Board (We use a NUCLEO-L053R8 optimized for low power applications) further with electrochemical toxic gas sensor expansion board with the Figaro TGS5141 CO sensor,which is linked with the TSU111 operational amplifier. The pack also includes a gas collector.
 
-![P-NUCLEO-IKA02A1](https://github.com/lucamaiano/lungsystem/raw/master/images/NUCLEO.png)
+![P-NUCLEO-IKA02A1](https://github.com/lucamaiano/lungsystem/blob/master/images/NUCLEO.png)
 
 To getting started with this pack follow [this guide](https://github.com/lucamaiano/lungsystem/wiki/2.-Getting-started-with-P-NUCLEO-IKA02A1). 
 
@@ -131,11 +136,11 @@ To getting started with this pack follow [this guide](https://github.com/lucamai
 Useful for good and safety monitoring of the air is to take under control also the pressure, humidity, temperature values of the environment. For these reason our prototype is provided for another board:
 2. B-L475E-IOT01A - STM32L4 Discovery kit IoT node (http://www.st.com/en/evaluation-tools/b-l475e-iot01a.html)
 
-![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/raw/master/images/en.b_l475e_iot01a.jpg)
+![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/blob/master/images/en.b_l475e_iot01a.jpg)
 
 The B-L475E-IOT01A Discovery kit for IoT node allows users not only to monitor pressure,humidity and temperature but also,thanks to Wi-fi module, to develop applications with direct connection to cloud servers.
 
-![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/raw/master/images/Immagine9.png)
+![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/blob/master/images/Immagine9.png)
 
 This kit is the quickest way to develop Iot application based on rich hardware,simple software and easy support to connect intelligent node service and build powerful services.
 
@@ -151,11 +156,11 @@ To getting started with this pack follow [this guide](https://github.com/lucamai
 * Tera Term (https://ttssh2.osdn.jp/index.html.en). It’s a serial line monitor that helps to read boards’ values. To set the Tera Term windows
 	* on Setup/Terminal window set to Receive AUTO and to Transmit LF
 	
-	![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/raw/master/images/TERATERM.png)
+	![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/blob/master/images/TERATERM.png)
 	
 	* on Setup/SerialPort window set the Baud rate to 115200
 	
-	![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/raw/master/images/TERATERM2.png)
+	![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/blob/master/images/TERATERM2.png)
 	
 	* For P-NUCLEO-IKA02A1:
 		1. IAR Embedded Workbench IDE (https://www.iar.com/iar-embedded-workbench/)
@@ -179,12 +184,13 @@ The system works thanks to a python Client that once launched, starts the http s
 ### How to Lunch the System
 
 To let the system work:
-1. [Install the LungSystem project on the prototype](https://github.com/lucamaiano/lungsystem/wiki/4.-How-to-install-the-LungSystem-project-on-the-prototype)
-2. Connect the prototype to the PC. After that on the Tera Term window this screen will be shown: 
+1. Go to *Hardware/LungSystem/Src/main.c* and add your SSID and PASSWORD to connect to a network
+2. [Install the LungSystem project on the prototype](https://github.com/lucamaiano/lungsystem/wiki/4.-How-to-install-the-LungSystem-project-on-the-prototype)
+3. Connect the prototype to the PC. After that on the Tera Term window this screen will be shown: 
 ![B-L475E-IOT01A](https://github.com/lucamaiano/lungsystem/blob/master/images/1.jpg)
 As you can see, the HTTP Server is waiting for a connection.
-3. Launch Flask. If Flask can’t work correctly it’s possible to collect the data locally with the script `loadBatch.py`. It will send the data to the Flask server when it will work. To launch loadBatch.py type from terminal the command `python loadBatch.py`
-4. Launch the Client on a differnt Terminal window typing the command 
+4. Launch Flask. If Flask can’t work correctly it’s possible to collect the data locally with the script `loadBatch.py`. It will send the data to the Flask server when it will work. To launch loadBatch.py type from terminal the command `python loadBatch.py`
+5. Launch the Client on a differnt Terminal window typing the command 
 `python Client.py`
 
 The system will ask for the ip address of the Server that is possible to insert manually from command line.
@@ -198,10 +204,11 @@ All the data collected will be shown on the Terminal window.
 We can see from the window on the left all the data collected from the Client (temperature,humidity,pressure, CO) and after sent to the Flask Server (window on the right). 
 Until the Client is stopped, the collection of data is done every 6-7 seconds.
 During the collection and sending of the light on the prototype will be flashing red and green like in
-[this video](https://github.com/lucamaiano/lungsystem/blob/master/images/video.mp4).
+[this video](https://github.com/lucamaiano/lungsystem/blob/master/https://github.com/lucamaiano/lungsystem/blob/master/images/video.mp4).
 
 
 Enjoy it!
+
 
 ### Real Measurements
 To test the effectivness of our system, we simulated three different scenarios. We have measured in three different days from 8:00am to 3:00pm.
